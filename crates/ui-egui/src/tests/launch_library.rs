@@ -338,7 +338,7 @@ fn return_opens_the_selected_library_and_a_failure_says_why() {
     settle(&mut h);
     assert!(h.app.session.library.is_none());
     let p = h.app.library_problem.as_ref().unwrap();
-    assert!(p.error.contains("already open in another LightCraft"), "who has it: {}", p.error);
+    assert!(p.error.contains("already open in another Atelier Lens"), "who has it: {}", p.error);
     assert!(p.chooser.as_ref().unwrap().libraries[1].unavailable.is_some(), "greyed out now");
     drop(lock);
     // ↑ to Alpha, Return: it opens
